@@ -1,0 +1,64 @@
+/* Buttons: base, variants (p = primary, w = white/outline, cy = cyan) and the hover-only "wave" sweep */
+.btn {
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 28px;
+  border-radius: 999px; font-weight: 600; will-change: transform;
+  transition: background-color .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease),
+    box-shadow .35s var(--ease), transform .35s var(--ease);
+}
+.btn.p { background: var(--cy); color: #001f26; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1); }
+.btn.p:hover {
+  transform: translateY(-2px); background-color: var(--cy); color: #001f26;
+  box-shadow: 0 10px 22px -6px rgba(0, 97, 148, .45), 0 3px 6px -2px rgba(0, 0, 0, .12);
+}
+.btn.w { background: var(--surf); border: 1px solid var(--line); }
+.btn.w:hover {
+  transform: translateY(-2px); background: var(--surf); border-color: var(--acc);
+  box-shadow: 0 8px 18px -8px rgba(0, 97, 148, .25);
+}
+.btn.cy { background: var(--cy); color: #001f26; padding: 8px 18px; font-size: 12px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1); }
+.btn.cy:hover {
+  background-color: var(--cy); color: #001f26; transform: translateY(-2px);
+  box-shadow: 0 10px 22px -6px rgba(57, 184, 253, .55), 0 3px 6px -2px rgba(0, 0, 0, .12);
+}
+.btn:active { transform: translateY(0) scale(.97); transition-duration: .12s; }
+.btn:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: background-color .2s, color .2s; }
+  .btn:hover, .btn:active { transform: none; }
+}
+
+/* CTA wave: plays only WHILE the pointer is on the button (lighter -> darker sweep, same colour at the end).
+   Leaving just fades it away; it never plays on the way out. */
+.btn.cy, .btn.p { --l: rgba(190, 242, 255, .75); --d: rgba(8, 110, 160, .45); position: relative; overflow: hidden; isolation: isolate; }
+.btn.p { --l: rgba(120, 190, 240, .55); --d: rgba(0, 30, 60, .5); }
+.btn.w, .ban .btn {
+  --l: color-mix(in srgb, var(--acc) 14%, transparent); --d: color-mix(in srgb, var(--acc) 38%, transparent);
+  position: relative; overflow: hidden; isolation: isolate;
+}
+.ban .btn { --l: rgba(57, 184, 253, .16); --d: rgba(57, 184, 253, .42); }
+
+.btn.cy::before, .btn.p::before, .btn.w::before, .ban .btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; opacity: 0;
+  background: linear-gradient(100deg, transparent 0%, transparent 33.3%, color-mix(in srgb, var(--l) 55%, transparent) 38%,
+    var(--l) 42.5%, color-mix(in srgb, var(--l) 50%, var(--d)) 46.5%, var(--d) 50%, color-mix(in srgb, var(--l) 50%, var(--d)) 53.5%,
+    var(--l) 57.5%, color-mix(in srgb, var(--l) 55%, transparent) 62%, transparent 66.7%, transparent 100%);
+  background-size: 300% 100%; background-position: 100% 0;
+  transition: opacity .3s ease, background-position 0s .3s;
+}
+.btn.cy:hover::before, .btn.p:hover::before, .btn.w:hover::before, .ban .btn:hover::before {
+  opacity: 1; background-position: 0% 0;
+  transition: opacity .15s ease, background-position 2s cubic-bezier(.45, .05, .55, .95);
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn.cy::before, .btn.p::before, .btn.w::before, .ban .btn::before { display: none; }
+}
+
+/* play icon on "Play Video" */
+.btn.w .play {
+  display: inline-grid; place-items: center; width: 26px; height: 26px; margin-right: 10px; border-radius: 50%;
+  background: var(--cy); color: #fff; flex: none;
+  transition: transform .35s cubic-bezier(.22, .61, .36, 1), box-shadow .35s;
+}
+.btn.w .play svg { margin-left: 2px; }
+.btn.w:hover .play { transform: scale(1.12); box-shadow: 0 0 0 5px color-mix(in srgb, var(--acc) 28%, transparent); }

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract illustration of a protective shield with a check mark">
+<defs>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#39b8fd" stop-opacity=".35"/><stop offset="1" stop-color="#39b8fd" stop-opacity="0"/></radialGradient>
+<linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39b8fd"/><stop offset="1" stop-color="#4cd7f6"/></linearGradient>
+<linearGradient id="sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39b8fd" stop-opacity=".22"/><stop offset="1" stop-color="#006194" stop-opacity=".06"/></linearGradient>
+</defs>
+<circle cx="1380" cy="380" r="380" fill="url(#gl)"/>
+<g transform="translate(1230 150)">
+<path d="M150 0L290 52V190C290 292 226 360 150 400C74 360 10 292 10 190V52Z" fill="url(#sf)" stroke="url(#st)" stroke-width="4" stroke-opacity=".9" stroke-linejoin="round"/>
+<path d="M150 36L260 76V190C260 272 212 328 150 364C88 328 40 272 40 190V76Z" fill="none" stroke="#39b8fd" stroke-opacity=".4" stroke-width="2"/>
+<path d="M98 200L137 240L212 156" fill="none" stroke="url(#st)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="none" stroke="#39b8fd" stroke-opacity=".35" stroke-width="1.6">
+<circle cx="1380" cy="350" r="250"/>
+<circle cx="1380" cy="350" r="320" stroke-dasharray="3 10"/>
+</g>
+<g fill="#4cd7f6"><circle cx="1130" cy="350" r="7"/><circle cx="1556" cy="216" r="6"/><circle cx="1290" cy="614" r="6"/></g>
+</svg>

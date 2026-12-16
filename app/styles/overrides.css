@@ -1,0 +1,5 @@
+/*
+ * Phone container padding. Imported LAST on purpose: in the original stylesheet this rule came after the section
+ * styles, so it also overrides their own .wrap padding (e.g. .hero-show, .fb). Keep it last to preserve the layout.
+ */
+@media (max-width: 520px) { .wrap { padding: 0 16px 16px 16px; } }

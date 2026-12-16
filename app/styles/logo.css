@@ -1,0 +1,26 @@
+/* HRTray logo: static core badge + four corner swirls that orbit in on load */
+.logo {
+  display: flex; align-items: center; gap: 8px; font: 800 20px var(--f-jk);
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.lg {
+  position: relative; display: block; height: 62px; aspect-ratio: 246/120;
+  background: var(--lgc) center/contain no-repeat;
+}
+.lg.lgf { height: 72px; background-image: var(--lgcd); }
+@media (max-width: 520px) { .lg { height: 50px; } }
+
+.lg .a {
+  position: absolute; inset: 0; background: center/contain no-repeat; pointer-events: none;
+  transform-origin: 24.2% 50%;
+  animation: orbit 1.7s cubic-bezier(.3, .55, .25, 1) backwards, orbitFade 1.7s linear backwards;
+  animation-delay: calc(.25s + var(--d, 0s));
+}
+.lg .tl { background-image: url(/images/logo-corner-tl.png); --d: 0s; }
+.lg .tr { background-image: url(/images/logo-corner-tr.png); --d: .15s; }
+.lg .br { background-image: url(/images/logo-corner-br.png); --d: .3s; }
+.lg .bl { background-image: url(/images/logo-corner-bl.png); --d: .45s; }
+/* each swirl starts invisible, travels clockwise around the badge and reaches full opacity as it lands in its corner */
+@keyframes orbit { from { transform: rotate(-110deg); } to { transform: rotate(0); } }
+@keyframes orbitFade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .lg .a { animation: none; } }

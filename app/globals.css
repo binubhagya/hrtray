@@ -1,0 +1,30 @@
+/*
+ * Layer order: Tailwind theme -> base -> components -> utilities.
+ * Tailwind's Preflight is intentionally NOT imported so the migrated site keeps
+ * the exact browser-default behaviour of the original HTML. The original
+ * hand-written CSS lives in ./styles/*.css inside the `components` layer, which
+ * means Tailwind utilities (used in the JSX) always win over it.
+ */
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+
+@import "./styles/base.css" layer(base);
+
+@import "./styles/ui.css" layer(components);
+@import "./styles/logo.css" layer(components);
+@import "./styles/buttons.css" layer(components);
+@import "./styles/header.css" layer(components);
+@import "./styles/hero.css" layer(components);
+@import "./styles/features.css" layer(components);
+@import "./styles/how.css" layer(components);
+@import "./styles/impact.css" layer(components);
+@import "./styles/pricing.css" layer(components);
+@import "./styles/blog.css" layer(components);
+@import "./styles/faq.css" layer(components);
+@import "./styles/banner.css" layer(components);
+@import "./styles/footer.css" layer(components);
+@import "./styles/dialogs.css" layer(components);
+@import "./styles/overrides.css" layer(components);
+
+@import "tailwindcss/utilities.css" layer(utilities);

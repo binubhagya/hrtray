@@ -1,0 +1,127 @@
+{
+  "blogPosts": [
+    {
+      "title": "How to cut resume screening time by 70% without losing signal",
+      "slug": "cut-resume-screening-time",
+      "excerpt": "A practical look at replacing keyword filters with role-based scoring, so recruiters review fewer resumes and still find the strongest engineers.",
+      "tag": "Screening",
+      "readTime": "6 min read",
+      "publishedOn": "2026-11-06",
+      "coverAlt": "Illustration: resume screening time drops from 10 hours to 3 hours, a 70% saving",
+      "body": "A practical look at replacing keyword filters with role-based scoring, so recruiters review fewer resumes and still find the strongest engineers."
+    },
+    {
+      "title": "Keyword matching vs. semantic matching: what recruiters should know",
+      "slug": "keyword-vs-semantic-matching",
+      "excerpt": "Why “Python” on a resume is not the same as production experience, and how semantic matching reads skills in context.",
+      "tag": "AI Hiring",
+      "readTime": "5 min read",
+      "publishedOn": "2026-10-29",
+      "coverAlt": "Illustration: keyword matching scores two candidates the same, semantic matching ranks real production experience higher",
+      "body": "Why “Python” on a resume is not the same as production experience, and how semantic matching reads skills in context."
+    },
+    {
+      "title": "Building a fair, explainable AI-assisted hiring process",
+      "slug": "fair-explainable-ai-hiring",
+      "excerpt": "How structured evaluation, transparent match scores and human oversight keep hiring decisions accountable.",
+      "tag": "Responsible AI",
+      "readTime": "7 min read",
+      "publishedOn": "2026-10-21",
+      "coverAlt": "Illustration: an explainable match score with structured criteria and a human making the final decision",
+      "body": "How structured evaluation, transparent match scores and human oversight keep hiring decisions accountable."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does HRTray help with candidate screening?",
+      "answer": "HRTray reads each resume against your role profile and scores skills, experience and career fit across dozens of dimensions, so you start with a ranked, explainable shortlist.",
+      "order": 0
+    },
+    {
+      "question": "Does HRTray make hiring decisions for recruiters?",
+      "answer": "No. HRTray surfaces and explains matches; recruiters and hiring managers always make the final call.",
+      "order": 1
+    },
+    {
+      "question": "Can HRTray handle a large number of applications?",
+      "answer": "Yes. Teams routinely screen over a thousand applicants within 24 hours of posting a role.",
+      "order": 2
+    },
+    {
+      "question": "How quickly can my team start using HRTray?",
+      "answer": "Most teams are up and running the same day — connect your ATS, define a role, and the first shortlist appears in minutes.",
+      "order": 3
+    }
+  ],
+  "features": [
+    {
+      "title": "AI Resume Match",
+      "audience": "For recruiters",
+      "description": "Screens and grades every resume in real time, so you see the strongest candidates first.",
+      "iconKey": "resume-match",
+      "tags": [
+        "Real-time screening",
+        "Learns from feedback",
+        "Fewer manual errors"
+      ],
+      "order": 0
+    },
+    {
+      "title": "Career-page Plug-in",
+      "audience": "For talent operations",
+      "description": "Connects to your careers page so only qualified resumes reach your inbox.",
+      "iconKey": "career-plugin",
+      "tags": [
+        "Instant candidate feedback",
+        "HR alerts",
+        "No duplicate applications"
+      ],
+      "order": 1
+    },
+    {
+      "title": "Hiring Pipeline",
+      "audience": "For hiring managers",
+      "description": "From job description to offer letter, manage every stage in one place.",
+      "iconKey": "pipeline",
+      "tags": [
+        "Job descriptions",
+        "Custom hiring stages",
+        "Interview scheduling",
+        "Offer letters"
+      ],
+      "order": 2
+    },
+    {
+      "title": "Candidate & Interviewer Portals",
+      "audience": "For the whole hiring team",
+      "description": "Candidates and interviewers get their own logins, with notifications at every step.",
+      "iconKey": "portals",
+      "tags": [
+        "Candidate portal",
+        "Interviewer portal",
+        "Notifications"
+      ],
+      "order": 3
+    }
+  ],
+  "steps": [
+    {
+      "title": "Define the Role",
+      "description": "Turn your hiring requirements into a clear candidate profile. Set the skills, experience and qualifications that matter for the role.",
+      "note": "Supported: PDF, DOCX, GH, LinkedIn",
+      "order": 0
+    },
+    {
+      "title": "Let AI Evaluate",
+      "description": "HRTray analyzes resumes against your role requirements to identify relevant skills, experience and career fit.",
+      "note": "48 dimensions analyzed per candidate",
+      "order": 1
+    },
+    {
+      "title": "Shortlist with Confidence",
+      "description": "Review AI-powered match scores and candidate insights to focus your time on the strongest prospects.",
+      "note": "Zero keyword fluff. 100% Signal.",
+      "order": 2
+    }
+  ]
+}

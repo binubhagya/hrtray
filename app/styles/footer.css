@@ -1,0 +1,35 @@
+/* Footer */
+footer { background: var(--foot); color: #cbd5e1; padding: 64px 0 0; margin-top: 80px; }
+.fg { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 32px; }
+footer .fh { margin: 0 0 16px; font: 600 12px var(--f-in); letter-spacing: .1em; color: #fff; }
+footer a { display: block; font-size: 14px; margin-bottom: 10px; opacity: .8; }
+footer a:hover { opacity: 1; color: var(--acc); }
+.flogo { display: block; padding: 0; background: none; border: 0; cursor: pointer; text-align: left; }
+.flogo:focus-visible { outline: 2px solid var(--acc); outline-offset: 6px; border-radius: 8px; }
+.pwr { margin: 12px 0 0; font-size: 13px; opacity: .75; }
+.fbar { background: #010d30; color: #84a8c5; margin-top: 56px; }
+.fb { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 18px; padding-bottom: 18px; font-size: 12px; }
+
+/* Social icons ("Let's connect") */
+footer .social { display: flex; flex-wrap: nowrap; align-items: center; gap: 12px; margin: 0; padding: 0; }
+footer .social a {
+  --sb: var(--acc); display: inline-grid; place-items: center; flex: none; width: 40px; height: 40px; margin: 0; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .18); background: transparent; color: #cbd5e1; opacity: 1; text-decoration: none;
+  transition: background-color .2s, border-color .2s, color .2s, transform .2s, box-shadow .2s;
+}
+footer .social a svg { display: block; width: 18px; height: 18px; fill: currentColor; }
+footer .social a:hover, footer .social a:focus-visible { color: #fff; background: var(--sb); border-color: var(--sb); transform: translateY(-2px); box-shadow: 0 8px 16px -8px var(--sb); }
+footer .social a:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
+footer .social a.fbk { --sb: #1877f2; }
+footer .social a.lnk { --sb: #0a66c2; }
+footer .social a.xtw { --sb: #000; }
+footer .social a.xtw:hover, footer .social a.xtw:focus-visible { border-color: rgba(255, 255, 255, .55); }
+footer .social a.ing:hover, footer .social a.ing:focus-visible {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+  border-color: transparent; box-shadow: 0 8px 16px -8px #d6249f;
+}
+@media (max-width: 900px) { .fg { grid-template-columns: 1fr; } footer .social { margin-top: 4px; } }
+@media (prefers-reduced-motion: reduce) {
+  footer .social a { transition: background-color .2s, border-color .2s, color .2s; }
+  footer .social a:hover, footer .social a:focus-visible { transform: none; }
+}

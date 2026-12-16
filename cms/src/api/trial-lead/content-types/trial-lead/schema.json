@@ -1,0 +1,12 @@
+{
+  "kind": "collectionType",
+  "collectionName": "trial_leads",
+  "info": { "singularName": "trial-lead", "pluralName": "trial-leads", "displayName": "Trial Lead" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "email": { "type": "email", "required": true },
+    "teamSize": { "type": "string" },
+    "plan": { "type": "string" }
+  }
+}

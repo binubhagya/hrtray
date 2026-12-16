@@ -1,0 +1,10 @@
+/* FAQ accordion */
+.faq { max-width: 792px; margin: 40px auto 0; text-align: left; }
+.fq { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 12px; overflow: hidden; }
+.fq button { width: 100%; display: flex; justify-content: space-between; padding: 16px; font-weight: 600; text-align: left; }
+.fq svg { transition: .25s; flex: none; }
+.fq .a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s; }
+.fq .a div { overflow: hidden; color: var(--mut); padding: 0 16px; font-size: 15px; }
+.fq.o .a { grid-template-rows: 1fr; }
+.fq.o .a div { padding-bottom: 16px; }
+.fq.o svg { transform: rotate(180deg); }

@@ -1,0 +1,25 @@
+/* Features: four cards that slide in from the right the first time the section is reached */
+.feat { padding: 80px 0 56px; overflow-x: clip; }
+.fx { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 48px; text-align: left; }
+.fxc {
+  display: flex; flex-direction: column; background: var(--lav); border: 1px solid transparent; border-radius: 24px; padding: 30px 28px 28px;
+  transition: transform .35s cubic-bezier(.22, .8, .3, 1), box-shadow .35s, border-color .35s;
+}
+.fxi {
+  width: 68px; height: 68px; border-radius: 20px; display: grid; place-items: center; margin-bottom: 22px; color: var(--pri);
+  background: linear-gradient(135deg, var(--surf), var(--soft)); border: 1px solid var(--line);
+  box-shadow: 0 10px 20px -12px rgba(0, 97, 148, .45); transition: background .35s, color .35s, transform .45s cubic-bezier(.3, 1.5, .5, 1);
+}
+.fxf { font: 700 11px/1 var(--f-in); letter-spacing: .14em; text-transform: uppercase; color: var(--pri); opacity: .85; margin-bottom: 10px; }
+.fxc h3 { font-size: 22px; line-height: 1.25; margin: 0 0 10px; }
+.fxc p { margin: 0 0 20px; color: var(--mut); font-size: 15px; line-height: 1.55; }
+.fxc .tg { margin: auto 0 0; }
+.tech { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 12px; margin-top: 40px; font-size: 14px; color: var(--mut); }
+.tech b { padding: 7px 16px; border-radius: 999px; background: var(--surf); border: 1px solid var(--line); color: var(--ink); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.fx.pre .fxc, .fx.go .fxc { transition: none; will-change: transform, opacity; backface-visibility: hidden; }
+.fx.pre .fxc { opacity: 0; transform: translate3d(100vw, 0, 0); }
+.fx.go .fxc { animation: fxIn 1.6s cubic-bezier(.22, .7, .2, 1) backwards; animation-delay: calc(var(--i, 0) * 140ms); }
+@keyframes fxIn { from { opacity: 0; transform: translate3d(100vw, 0, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
+@media (max-width: 1100px) { .fx { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .fx { grid-template-columns: 1fr; } .fxc { padding: 26px 24px; } }
+@media (prefers-reduced-motion: reduce) { .fx.pre .fxc { opacity: 1; transform: none; } .fx.go .fxc { animation: none; } }

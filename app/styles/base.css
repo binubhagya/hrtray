@@ -1,0 +1,38 @@
+/* Design tokens, reset, typography and layout primitives */
+:root {
+  --bg: #fff; --ink: #131b2e; --txt2: #3f4850; --mut: #707881; --pri: #006194; --acc: #39b8fd;
+  --soft: #e2e7ff; --chip: #f7f8fc; --card: #f8faff; --line: #e6ecf5; --hero: #cfeffc; --surf: #fff;
+  --foot: #05184c; --cy: #4cd7f6; --cya: #00bae3; --feat: #dbf0f3; --lav: #f2f3ff; --bs: #ebedff;
+  --lgc: url(/images/logo-light-core.png);
+  --lgcd: url(/images/logo-dark-core.png);
+  /* next/font injects --font-jakarta / --font-inter / --font-mono on <html> */
+  --f-jk: var(--font-jakarta, 'Plus Jakarta Sans'), Inter, system-ui, sans-serif;
+  --f-in: var(--font-inter, Inter), system-ui, sans-serif;
+  --f-mono: var(--font-mono, 'JetBrains Mono'), monospace;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+:root[data-theme="dark"] {
+  --feat: #0f2536; --lav: #14203a; --bs: #1a2a44; --chip: #16233a; --txt2: #b6c2d4; --bg: #0b1220;
+  --ink: #f1f5f9; --mut: #94a3b8; --pri: #38b6ff; --soft: #12304a; --card: #111b2e; --line: #22324a;
+  --hero: #0e2a44; --surf: #0f1a2d; --foot: #060b14; --lgc: var(--lgcd);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 500 16px/1.5 var(--f-jk); }
+h1, h2, h3 { font-family: var(--f-jk); letter-spacing: -.02em; margin: 0; }
+.mono { font-family: var(--f-mono); }
+button { font: inherit; cursor: pointer; border: 0; color: inherit; background: none; }
+a { color: inherit; text-decoration: none; }
+
+.wrap { max-width: 1184px; margin: 0 auto; padding: 0 24px; }
+
+section { padding: 80px 0; }
+.c { text-align: center; }
+.c h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; line-height: 1.15; max-width: 760px; margin: 16px auto; }
+.c p { max-width: 680px; margin: 0 auto; color: var(--mut); }
+.cyan { color: var(--cya); }
+.small { font-size: 12px; color: var(--mut); }
+.alt { background: color-mix(in srgb, var(--card) 50%, var(--bg)); }

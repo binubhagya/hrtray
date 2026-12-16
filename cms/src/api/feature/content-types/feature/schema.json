@@ -1,0 +1,15 @@
+{
+  "kind": "collectionType",
+  "collectionName": "features",
+  "info": { "singularName": "feature", "pluralName": "features", "displayName": "Feature" },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {},
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "audience": { "type": "string", "required": true },
+    "description": { "type": "text", "required": true },
+    "iconKey": { "type": "enumeration", "enum": ["resume-match", "career-plugin", "pipeline", "portals"], "required": true },
+    "tags": { "type": "json", "required": true },
+    "order": { "type": "integer", "default": 0 }
+  }
+}

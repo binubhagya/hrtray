@@ -1,0 +1,32 @@
+/* Pricing: single horizontal "Basic" card */
+.basic {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); max-width: 980px; margin: 48px auto 0; border-radius: 28px; overflow: hidden;
+  text-align: left; background: var(--surf); border: 1px solid var(--line); box-shadow: 0 40px 80px -30px rgba(0, 97, 148, .45);
+}
+.basic .bl { position: relative; overflow: hidden; color: #fff; padding: 48px 44px; background: linear-gradient(135deg, #4cd7f6, #0b7bc7 58%, #4bb4f8); }
+.basic .bl:before, .basic .bl:after { content: ""; position: absolute; border-radius: 28%; border: 34px solid rgba(255, 255, 255, .08); pointer-events: none; }
+.basic .bl:before { width: 300px; height: 300px; right: -110px; top: -110px; }
+.basic .bl:after { width: 200px; height: 200px; left: -80px; bottom: -90px; }
+.basic .bl > * { position: relative; }
+.bpill { display: inline-block; padding: 6px 16px; border-radius: 999px; background: rgba(255, 255, 255, .18); border: 1px solid rgba(255, 255, 255, .3); font: 700 12px/1 var(--f-in); letter-spacing: .18em; text-transform: uppercase; }
+.bprice { display: flex; align-items: baseline; gap: 4px; margin: 26px 0 2px; font-family: var(--f-jk); font-weight: 800; line-height: 1; letter-spacing: -2px; }
+.bprice .cur { font-size: 44px; align-self: flex-start; margin-top: 8px; letter-spacing: 0; }
+.bprice .amt { font-size: 84px; }
+.bprice .sl { font-size: 34px; letter-spacing: 0; opacity: .85; }
+.basic .per { font: 500 16px var(--f-in); opacity: .85; }
+.basic .bdesc { margin: 18px 0 28px; font-size: 16px; line-height: 1.55; color: rgba(255, 255, 255, .92); max-width: 300px; }
+.basic .btn { width: 100%; border-radius: 999px; font-weight: 700; }
+.basic .btn.w { background: #fff; color: #00507d; border-color: transparent; box-shadow: 0 12px 26px -10px rgba(0, 30, 60, .55); }
+.basic .btn.w:hover { background: #fff; color: #00507d; transform: translateY(-2px); }
+.bnote { margin-top: 16px; font: 500 13px var(--f-in); opacity: .85; text-align: center; }
+.basic .br { padding: 48px 44px; display: flex; flex-direction: column; justify-content: center; }
+.basic .br h3 { font-size: 22px; margin: 0 0 22px; }
+.basic .br ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.basic .br li { display: flex; align-items: center; gap: 14px; font: 500 16px var(--f-in); color: var(--ink); }
+.basic .br li i { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--soft); color: var(--pri); }
+@media (max-width: 860px) {
+  .basic { grid-template-columns: 1fr; }
+  .basic .bl, .basic .br { padding: 36px 28px; }
+  .bprice .amt { font-size: 68px; }
+  .basic .bdesc { max-width: none; }
+}

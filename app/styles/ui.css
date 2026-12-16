@@ -1,0 +1,17 @@
+/* Small shared UI atoms: pill, tags, toast */
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+  background: var(--soft); color: var(--ink); font: 700 12px var(--f-jk); letter-spacing: .6px;
+  text-transform: uppercase; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .05));
+}
+.pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--acc); }
+
+.tg { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.tg span { padding: 4px 12px; border-radius: 999px; background: var(--cy); color: #00303f; font-size: 12px; font-weight: 500; }
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  transform: translate(-50%, 100px); background: #0f172a; color: #fff; padding: 12px 20px;
+  border-radius: 12px; font-size: 14px; transition: .3s; z-index: 50; opacity: 0;
+}
+.toast.on { transform: translate(-50%, 0); opacity: 1; }

@@ -1,0 +1,7 @@
+/* Closing call-to-action banner */
+.ban { background: linear-gradient(115deg, #a5dbff, #0b7bc7 55%, #4bb4f8); color: #fff; border-radius: 24px; padding: 55px 32px; text-align: center; position: relative; overflow: hidden; }
+.ban h2 { font-size: clamp(28px, 4.5vw, 46px); font-weight: 800; margin: 12px auto 16px; max-width: 800px; line-height: 55px; }
+.ban .btn { background: #fff; color: #006194; }
+.ban .btn:hover { background: #fff; color: #00507d; transform: translateY(-2px); box-shadow: 0 12px 26px -8px rgba(0, 0, 0, .35); }
+.ban:after { content: ""; position: absolute; right: -120px; bottom: -160px; width: 384px; height: 384px; border-radius: 28%; border: 40px solid rgba(255, 255, 255, .08); }
+.ban .highlight { margin: 20px 0; }
