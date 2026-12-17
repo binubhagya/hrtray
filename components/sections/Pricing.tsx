@@ -1,6 +1,5 @@
 import { CheckIcon } from "@/components/ui/CheckIcon";
 import { Pill } from "@/components/ui/Pill";
-import { TrialButton } from "@/components/ui/ModalTriggers";
 import { basicPlan } from "@/lib/content";
 
 export function Pricing() {
@@ -29,9 +28,9 @@ export function Pricing() {
             </div>
             <div className="per">{basicPlan.billing}</div>
             <p className="bdesc">{basicPlan.description}</p>
-            <TrialButton className="btn w" plan={basicPlan.name}>
+            <a className="btn w" href="https://app.hrtray.com/auth/signin?redirect=subscription&event=create">
               {basicPlan.cta}
-            </TrialButton>
+            </a>
             <div className="bnote">{basicPlan.note}</div>
           </div>
           <div className="br">

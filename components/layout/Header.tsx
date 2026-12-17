@@ -73,8 +73,7 @@ export function Header() {
             ),
           )}
           <span className="nav-extra">
-            {/* TODO(integration): "#login" has no target in the original site; point it at the HRTray app sign-in URL. */}
-            <a className="nav-login" href="#login" onClick={closeMenu}>
+            <a className="nav-login" href="https://app.hrtray.com/auth/signin" onClick={closeMenu}>
               Login
             </a>
             <TrialButton className="btn cy nav-cta" onActivate={closeMenu}>
@@ -84,7 +83,7 @@ export function Header() {
         </nav>
 
         <div className="hr">
-          <a className="bd" href="#login">
+          <a className="bd" href="https://app.hrtray.com/auth/signin">
             Login
           </a>
           <TrialButton className="btn cy">Start Free Trial</TrialButton>
